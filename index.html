@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Untuk Izza</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="lagu.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="image-overlay" class="hidden" onclick="closeImage()">
+        <span class="close-btn">&times;</span>
+        <img id="expanded-img">
+    </div>
+
+    <div id="main-container">
+        <div id="intro-container">
+            <div class="profile-circle">
+                <img src="profile.jpg" alt="Foto Profil">
+            </div>
+            <div class="names">
+                <p class="from-text">Dari: AHMAD IBRAHIM</p>
+                <p class="to-text">Untuk: IZZA MAR'ATUL AZALIA🤍</p>
+            </div>
+            <button id="start-btn" onclick="startProject()">LANJUT</button>
+        </div>
+
+        <div id="letter-container" class="hidden" onclick="openLetter()">
+            <img src="https://png.pngtree.com/png-clipart/20240209/ourmid/pngtree-love-envelopes-png-image_11618577.png" class="envelope">
+            <p class="letter-text">♡ Letter For You ♡</p>
+        </div>
+
+        <div id="valentine-card" class="hidden">
+            <div class="card-header">
+                <span>OUR PROMISE</span>
+                <div class="window-controls">_ □ X</div>
+            </div>
+            <div class="card-body">
+                <h2 id="question">apakah kamu bisa memegang janji aku, ay..?</h2>
+                <h5 id="sub-question">janji jangan nangis ya</h5>
+                <div class="gif-container">
+                    <img id="cat-gif" src="https://up.yimg.com/ib/th/id/OIP.k9hqsR_-8VxJgGTVVXrvmwAAAA?pid=Api&rs=1&c=1&qlt=95&w=103&h=121">
+                </div>
+                <div class="btn-group">
+                    <button id="yes-btn" onclick="showDeepTalk()">⛔</button>
+                    <button id="no-btn" onmouseover="moveNoButton()" onclick="moveNoButton()">....</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="deep-talk-card" class="hidden">
+            <div class="card-header"><span>deep talk</span><div class="window-controls">_ □ X</div></div>
+            <div class="card-body scroll-box">
+                <p id="typewriter-text" class="deep-text"></p> 
+                <button id="btn-galeri" class="pixel-btn hidden" onclick="showGallery()">LIHAT KENANGAN KITA</button>
+            </div>
+        </div>
+
+        <div id="gallery-card" class="hidden">
+            <div class="card-header"><span>MEMORIES IN ROBLOX</span><div class="window-controls">_ □ X</div></div>
+            <div class="card-body">
+                <p style="font-size: 7px; color: #2e7d32; margin-bottom: 10px;">(Klik foto untuk memperbesar)</p>
+                <div class="gallery-grid">
+                    <img src="roblox1.jpg" onclick="expandImage(this)">
+                    <img src="roblox2.jpg" onclick="expandImage(this)">
+                    <img src="roblox3.jpg" onclick="expandImage(this)">
+                    <img src="roblox4.jpg" onclick="expandImage(this)">
+                </div>
+                <p class="final-wish">"Terima kasih sudah ada di hidupku, Izza." 🤍</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
